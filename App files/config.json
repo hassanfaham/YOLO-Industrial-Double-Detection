@@ -1,0 +1,23 @@
+{
+    "project": "yolo_soldering_detection",
+    "initial_model_path": "./models/double_perspective_det.pt",
+    "watch_right_folder_path": "./destination_images/mini folder 1",
+    "watch_left_folder_path": "./destination_images/mini folder 2",
+    "queue_size": 120,
+    "prediction_parameters": {
+        "classes": null,
+        "iou": 0.5,
+        "conf": 0.6
+    },
+    "plotting_parameters": {
+        "show_conf": false,
+        "show_labels":true
+    },
+    "status_logic": {
+        "nok": ["nok"],
+        "ok": ["ok"]
+    }
+}
+  
+
+
