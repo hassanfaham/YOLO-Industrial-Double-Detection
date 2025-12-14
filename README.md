@@ -1,4 +1,4 @@
-# YOLO Single Classification Grid
+# YOLO Industrial Double Detection
 
 ## Description
 This project is an image detection application that uses the YOLO model to detect defective industrial images into predefined categories from a production line. It processes images in real-time from a monitored folder and visualizes results in a double canvas format (including top and bottom perspectives). The application provides an easy-to-use interface with the ability to upload models, counters with their perspective percentages, and display image processing results with bounding boxes.
